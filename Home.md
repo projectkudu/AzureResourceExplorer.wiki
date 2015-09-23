@@ -13,3 +13,7 @@ This is the primary mechanism that Explorer uses to discover things. The downsid
 ### From Swagger specs
 
 For a small set of providers like Web Apps, Explorer uses a spec that gives it a full definition of the API available for the provider. This gives much richer information than what we can get from ARM, but right now it's not available for most providers.
+
+### Explorer tweets from the community
+
+[[Cool tweets]]
